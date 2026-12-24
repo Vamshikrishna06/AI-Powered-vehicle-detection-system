@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite*
+*.mp4
+*.avi
+*.pt
+data/raw/
+data/frames/
+data/manifest.json
+outputs/*
+!outputs/README.md
+!outputs/sample_visualizations/
